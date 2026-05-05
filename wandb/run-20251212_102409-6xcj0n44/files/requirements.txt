@@ -141,7 +141,7 @@ aiohappyeyeballs==2.6.1
 aiosignal==1.4.0
 xxhash==3.6.0
 dill==0.4.0
-aiohttp==3.13.0
+aiohttp==3.13.4
 multiprocess==0.70.16
 datasets==4.2.0
 tzdata==2025.2
