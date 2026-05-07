@@ -175,7 +175,7 @@ seqeval==1.2.2
 joblib==1.5.2
 scikit-learn==1.7.2
 scipy==1.16.2
-keras==3.11.3
+keras==3.13.2
 tf_keras==2.20.1
 accelerate==1.10.1
 huggingface==0.0.1
