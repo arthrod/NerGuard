@@ -131,7 +131,7 @@ jupyterlab_pygments==0.3.0
 prompt_toolkit==3.0.52
 networkx==3.5
 notebook==7.4.7
-jupyterlab==4.4.9
+jupyterlab==4.5.9
 jedi==0.19.2
 propcache==0.4.1
 yarl==1.22.0
