@@ -70,7 +70,7 @@ tornado==6.5.2
 ipykernel==6.30.1
 httpx==0.28.1
 jupyterlab_server==2.27.3
-soupsieve==2.8
+soupsieve==2.8.4
 traitlets==5.14.3
 babel==2.17.0
 attrs==25.4.0
