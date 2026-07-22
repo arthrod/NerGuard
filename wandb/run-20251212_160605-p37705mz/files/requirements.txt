@@ -43,7 +43,7 @@ pillow==11.3.0
 rich==14.2.0
 Pygments==2.19.2
 tensorboard==2.20.0
-setuptools==80.9.0
+setuptools==83.0.0
 python-json-logger==4.0.0
 nest-asyncio==1.6.0
 jupyter_core==5.8.1
